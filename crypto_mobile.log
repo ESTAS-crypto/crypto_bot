@@ -1,0 +1,6 @@
+2025-08-04 10:18:36,416 - CRITICAL - Fatal error: 'MobileEnhancedConfig' object has no attribute 'is_mobile'
+2025-08-04 10:18:46,903 - CRITICAL - Fatal error: 'MobileEnhancedConfig' object has no attribute 'is_mobile'
+2025-08-04 10:18:57,725 - CRITICAL - Fatal error: 'MobileEnhancedConfig' object has no attribute 'is_mobile'
+2025-08-04 10:23:34,027 - CRITICAL - Fatal error: 'MobileEnhancedConfig' object has no attribute 'is_mobile'
+2025-08-04 10:23:54,898 - CRITICAL - Fatal error: 'MobileEnhancedConfig' object has no attribute 'is_mobile'
+2025-08-04 10:23:58,854 - CRITICAL - Fatal error: 'MobileEnhancedConfig' object has no attribute 'is_mobile'
